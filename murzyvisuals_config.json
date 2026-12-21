@@ -1,9 +1,7 @@
 {
-  "promos": [
-    {
-      "code": "MURUTSU",
-      "discountPercent": 50,
-      "activationLimit": 1000000
-    }
-  ]
+  "format": "murzyvisuals-aes256-gcm-v1",
+  "salt": "rb/vpkmUgAidahi\u002BJD/R\u002BQ==",
+  "nonce": "yL77tExkjItohxgi",
+  "tag": "gtKa1mNYcvvdrRt6AsgmVQ==",
+  "ciphertext": "AVSDTeP2nQF6xXPsuVR25yynzdvS1vPzFRNec2EDlqbiQerZQCfnITBy91b9YFMF\u002BrROSGz\u002BEpE9V7x9KEGsY\u002BJpsjKQNm13PyeLmR7pFwiOaq9lFi5qnixPL/lM7AL6nZ5fkfMAzZgiABzGyao9RKjxjs2S76yvIvmg2reD/YztIkACK7N7F8luoy/jZF6a35h4kmmrYkxSzr1SrljkyxzBYZfONtu4SjtB6cjjpgY0/XdfCKM4WdWrkS4Gg46326H6/Z\u002Bs5wxlCeAczgiKLBeFsxTr8RCFB4o\u002BRdUU7kYLwPyV"
 }
