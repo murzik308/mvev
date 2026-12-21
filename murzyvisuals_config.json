@@ -1,0 +1,9 @@
+{
+  "promos": [
+    {
+      "code": "MURUTSU",
+      "discountPercent": 50,
+      "activationLimit": 1000000
+    }
+  ]
+}
